@@ -12,3 +12,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
+## Tree of knowledge
+
+```java
+Systemm.out.print("Hola mundo");
+```
+
